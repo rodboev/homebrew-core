@@ -4,6 +4,7 @@ class Gitui < Formula
   url "https://github.com/gitui-org/gitui/archive/refs/tags/v0.28.1.tar.gz"
   sha256 "0400cbf59605490b5fb8779f9af41fa4d7a1bb748093ca0e13156a5dff31c7aa"
   license "MIT"
+  revision 1
   head "https://github.com/gitui-org/gitui.git", branch: "master"
 
   no_autobump! because: :bumped_by_upstream
@@ -20,7 +21,7 @@ class Gitui < Formula
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`
   depends_on "libssh2"
   depends_on "openssl@4"
 
