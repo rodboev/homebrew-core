@@ -4,6 +4,7 @@ class GitBranchless < Formula
   url "https://github.com/arxanas/git-branchless/archive/refs/tags/v0.11.1.tar.gz"
   sha256 "e71f3e0b6cdbe9948dcabd6e70a18a29285d8a6af3e54bf91192f1aea7099c7c"
   license any_of: ["Apache-2.0", "MIT"]
+  revision 1
   head "https://github.com/arxanas/git-branchless.git", branch: "master"
 
   # Upstream appears to use GitHub releases to indicate that a version is
@@ -27,7 +28,7 @@ class GitBranchless < Formula
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`
 
   deny_network_access!
 
