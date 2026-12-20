@@ -4,7 +4,7 @@ class Prr < Formula
   url "https://github.com/danobi/prr/archive/refs/tags/v0.21.0.tar.gz"
   sha256 "891d8b2bc0397027e909750ac7891ca3d6e215acab59a48d5b2da35e60b45b8c"
   license "GPL-2.0-or-later"
-  revision 1
+  revision 2
   head "https://github.com/danobi/prr.git", branch: "master"
 
   bottle do
@@ -18,7 +18,7 @@ class Prr < Formula
 
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`
   depends_on "libssh2"
   depends_on "openssl@4"
 
