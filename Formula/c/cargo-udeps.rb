@@ -4,7 +4,7 @@ class CargoUdeps < Formula
   url "https://github.com/est31/cargo-udeps/archive/refs/tags/v0.1.61.tar.gz"
   sha256 "c50b60817cf112fb8cfd4272bbdd3c342947c72aeb60435c87d45d197da96e77"
   license any_of: ["Apache-2.0", "MIT"]
-  revision 1
+  revision 2
 
   bottle do
     manifest_sha256 "45cfa69c50cf0213bf9c21891e18dbf55853b5b45eec734db288197381105f04"
@@ -18,7 +18,7 @@ class CargoUdeps < Formula
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
   depends_on "rustup" => :test
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`
   depends_on "libssh2"
   depends_on "openssl@4"
 
