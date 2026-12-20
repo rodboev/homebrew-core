@@ -4,6 +4,7 @@ class Fselect < Formula
   url "https://github.com/jhspetersson/fselect/archive/refs/tags/0.10.5.tar.gz"
   sha256 "6bce95ce28acbba074c36911d176c0a38b6799010653afa1abc35084bad642b0"
   license any_of: ["Apache-2.0", "MIT"]
+  revision 1
 
   bottle do
     manifest_sha256 "db78f917d6c6d828fde8e0af72a31aa2d10f75fdb0877957cedf241b33260a9d"
@@ -17,8 +18,7 @@ class Fselect < Formula
   depends_on "cmake" => :build # for libz-ng-sys
   depends_on "pkgconf" => :build
   depends_on "rust" => :build
-
-  depends_on "libgit2"
+  depends_on "libgit2@1.9" # TODO: migrate to `libgit2`
 
   uses_from_macos "bzip2"
 
